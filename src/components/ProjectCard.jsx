@@ -10,12 +10,12 @@ export default function ProjectCard({ project }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white transition-all duration-300 hover:-translate-y-1 hover:border-ink/25 hover:shadow-[0_12px_32px_rgba(17,24,39,0.08)]">
       {/* Screenshot */}
-      <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface">
+      <div className="relative aspect-16/10 overflow-hidden border-b border-line bg-surface">
         <img
           src={project.screenshot}
           alt={`${project.title} screenshot`}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
         />
       </div>
 

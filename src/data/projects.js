@@ -13,7 +13,7 @@
 // site root — replace the two SVG files with actual screenshots, keeping the
 // names or updating these paths.
 const PLACEHOLDER_ECOMMERCE = '/projects/placeholder-Ecommerce.png'
-const PLACEHOLDER_CHAT = '/projects/placeholder-chat.svg'
+const PLACEHOLDER_CHAT = '/projects/placeholder-Chat.png'
 
 export const projects = [
   {
@@ -62,7 +62,7 @@ export const projects = [
       'Socket.IO',
     ],
     screenshot: PLACEHOLDER_CHAT, // TODO: replace with the chat app screenshot
-    liveUrl: null, // TODO: add the deployed live demo URL
-    repoUrl: null, // TODO: add the GitHub repository URL
+    liveUrl: "https://chat-app-0my2.onrender.com",
+    repoUrl: "https://github.com/rajan18236/message-app",
   },
 ]
